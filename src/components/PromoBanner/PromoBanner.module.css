@@ -1,0 +1,72 @@
+/* Главный контейнер баннера */
+.banner {
+  width: 1160px;
+  height: 181px;
+  border-radius: 20px;
+  background-color: rgba(26, 26, 26, 0.4); 
+  
+  display: flex;
+  align-items: center;
+  padding-left: 92px; 
+}
+
+/* Контейнер для кнопки и текста */
+.innerContent {
+  display: flex;
+  align-items: center;
+  gap: 46px; /* Расстояние между кнопкой и текстом */
+}
+
+/* --- Кнопка-пилюля --- */
+.exploreBtn {
+  height: 79px;
+  border-radius: 1000px;
+  background-color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  
+  display: flex;
+  align-items: center;
+  padding-left: 40px; /* Отступ текста слева */
+  padding-right: 12px; /* Отступ черного круга справа */
+  gap: 18px; /* Расстояние от текста до круга */
+  
+  transition: transform 0.2s ease;
+}
+
+.exploreBtn:hover {
+  transform: scale(1.02);
+}
+
+.btnText {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 1; 
+  letter-spacing: -0.06em; 
+  color: #000000;
+}
+
+/* Черный круг внутри кнопки */
+.circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 40.02px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Текст справа --- */
+.text {
+  width: 457px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #FFFFFF;
+  text-align: justify;
+  margin: 0;
+}

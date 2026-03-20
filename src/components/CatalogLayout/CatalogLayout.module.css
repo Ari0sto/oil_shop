@@ -1,0 +1,69 @@
+.section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+  color: #ffffff;
+}
+
+.container {
+  width: 1420px;
+  display: flex;
+  justify-content: space-between; /* Расталкивает сайдбар и контент по краям */
+  align-items: flex-start; /* Чтобы сайдбар не тянулся на всю высоту контента */
+}
+
+/* --- САЙДБАР --- */
+.sidebar {
+  width: 224px;
+  border: 1px dashed #555; /* Временная рамка для наглядности */
+  padding: 20px;
+  min-height: 500px;
+}
+
+/* --- ЗОНА КОНТЕНТА --- */
+.contentArea {
+  width: 1160px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 1. Верхние промо-карточки */
+.topPromoCards {
+  width: 100%;
+  height: 428px;
+  display: flex;
+  gap: 15px;
+}
+.promoCardPlaceholder {
+  flex: 1; /* Карточки займут по 50% ширины */
+  border: 1px dashed #8c9eff;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* 2 & 4. Сетка товаров */
+.productGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 одинаковые колонки */
+  gap: 20px; /* Расстояние между товарами (подобрать, если там не 20) */
+}
+.productCardPlaceholder {
+  height: 366px; /* высота карточки товара */
+  border: 1px dashed #4CAF50;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* 5. Нижние промо-карточки */
+.bottomPromoCards {
+  width: 100%;
+  height: 465px;
+  display: flex;
+  gap: 15px;
+}
+.largePromoPlaceholder {
+  flex: 1;
+  border: 1px dashed #ff9800;
+  display: flex; align-items: center; justify-content: center;
+}

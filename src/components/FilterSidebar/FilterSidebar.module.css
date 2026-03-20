@@ -1,0 +1,199 @@
+/* Главный контейнер сайдбара */
+.sidebar {
+  width: 224px;
+}
+
+/* Внутренний контейнер с элементами */
+.innerContainer {
+  width: 201px;
+  margin-left: 23px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* --- Шапка (Filters) --- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 201px;
+  height: 24px;
+}
+
+.title {
+  font-family: 'HelveticaNeueCyr', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1;
+  color: #141412;
+  margin: 0;
+}
+
+/* --- Блок цены --- */
+.priceBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 201px;
+}
+
+.priceLabel {
+  font-family: 'HelveticaNeueCyr', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+  color: #929292;
+}
+
+/* Контейнер ползунка */
+.sliderContainer {
+  width: 201px;
+  padding: 5px 0;
+}
+
+/* --- Кастомный ползунок --- */
+.rangeInput {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 100px;
+  background: #A4C245; /* Зеленая полоска */
+  outline: none;
+}
+
+/* кружочек (thumb) */
+.rangeInput::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #A4C245;
+  cursor: pointer;
+}
+
+/* Стилизация кружочка для Firefox */
+.rangeInput::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #A4C245;
+  cursor: pointer;
+}
+
+/* Подписи под ползунком */
+.priceValues {
+  display: flex;
+  justify-content: space-between;
+  width: 201px;
+}
+
+.priceText {
+  font-family: 'HelveticaNeueCyr', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 20px;
+  color: #141412;
+}
+
+/* --- Разделительная линия --- */
+.divider {
+  width: 201px;
+  height: 1px;
+  background-color: rgba(20, 20, 18, 0.2);
+}
+
+/* =========================================
+   СТИЛИ ДЛЯ ГРУПП ЧЕКБОКСОВ 
+   ========================================= */
+
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 201px;
+}
+
+.groupTitle {
+  font-family: 'HelveticaNeueCyr', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+  color: #929292;
+  margin: 0;
+}
+
+.optionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Строка с одним вариантом (Label) */
+.checkboxRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 20px;
+  cursor: pointer;
+}
+
+.optionText {
+  font-family: 'HelveticaNeueCyr', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #141412;
+}
+
+.hiddenCheckbox {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* кастомный квадратик 20x20 */
+.customCheckbox {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid #A1A1AA;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+/* Состояние, когда чекбокс нажат */
+.activeCheckbox {
+  background-color: #141412; /* Черный фон для активного состояния */
+  border-color: #141412;
+}
+
+/* Кнопка Save All */
+.saveAllBtn {
+  font-family: 'HelveticaNeueCyr', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #4B551E;
+  text-transform: uppercase;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  margin-top: 5px; /* Небольшой отступ от последнего чекбокса */
+  transition: opacity 0.2s ease;
+}
+
+.saveAllBtn:hover {
+  opacity: 0.7;
+}

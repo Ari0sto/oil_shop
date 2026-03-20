@@ -1,0 +1,99 @@
+/* Внешний контейнер */
+.header {
+  background-color: #000000;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  
+  /* отступы */
+  padding: 20px 160px; 
+  color: #FEFBF6; /* Белый текст*/
+}
+
+/* Внутренний контейнер с контентом */
+.innerContainer {
+  width: 1120px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* расстояние между верхним рядом и поиском */
+}
+
+/* --- Верхний ряд --- */
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftGroup {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Отступ между лого, чертой и меню (подобрать по Figma) */
+}
+
+.logo {
+  color: #4B551E; /* цвет логотипа */
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.divider {
+  color: #555555; /* Цвет вертикальной черты */
+}
+
+.nav {
+  display: flex;
+  gap: 24px; /* Расстояние между ссылками меню */
+}
+
+.nav a {
+  transition: opacity 0.2s ease;
+}
+
+.nav a:hover {
+  opacity: 0.7; /* Легкий эффект при наведении */
+}
+
+.rightGroup {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* Расстояние между иконками справа */
+  cursor: pointer;
+}
+
+.localization {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* --- Нижний ряд (Поиск) --- */
+.searchRow {
+  width: 100%;
+}
+
+.searchWrapper {
+  display: flex;
+  align-items: center;
+  background-color: #1a1a1a; /* Темно-серый фон для поля поиска (посмотреть точный цвет в Figma) */
+  border-radius: 8px; /* Скругление углов, посмотреть в Figma параметр border-radius */
+  padding: 12px 16px;
+}
+
+.searchIcon {
+  color: #888888;
+  margin-right: 12px;
+}
+
+.searchInput {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #888888;
+}

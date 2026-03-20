@@ -1,0 +1,112 @@
+.section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 0 40px 0;
+}
+
+.container {
+  width: 1410px;
+  display: flex;
+  gap: 10px;
+}
+
+.card {
+  width: 345px;
+  background-color: #D3D3D3;
+  border-top: 0px;
+  border-right: 2px solid #00000033;
+  border-bottom: 2px solid #00000033;
+  border-left: 2px solid #00000033;
+  border-radius: 0 0 65px 65px;
+  
+  /* Отступы внутри карточки */
+  padding: 30px 20px 20px 20px;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Расстояние между картинкой, контентом и кнопкой */
+}
+
+/* --- Заглушка для картинки --- */
+.imagePlaceholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px; /* Примерная высота зоны картинки */
+}
+
+/* --- Контент (Пилюли и тексты) --- */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pillsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pill {
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 14px;
+}
+
+/* Стиль для первой пилюли (темной) */
+.pillDark {
+  background-color: #0d0f1a;
+  color: #ffffff;
+  border: 1px solid #0d0f1a;
+}
+
+/* Стиль для остальных пилюль */
+.pillLight {
+  background-color: transparent;
+  color: #8c9eff; /* Голубовато-сиреневый текст */
+  border: 1px solid #8c9eff; /* Голубовато-сиреневая рамка */
+}
+
+.title {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: normal;
+}
+
+.description {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+/* --- Кнопка --- */
+.buttonContainer {
+  display: flex;
+  justify-content: center; /* Центрируем кнопку по горизонтали */
+  margin-top: auto; /* Прижимаем кнопку к самому низу карточки */
+  padding-top: 20px;
+}
+
+.circleBtn {
+  width: 79px;
+  height: 79px;
+  border-radius: 50%; /* Делает идеальный круг */
+  background-color: #000000; /* Черный фон кнопки */
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.circleBtn:hover {
+  transform: scale(1.05);
+}
+
+.arrow {
+  color: #ffffff; /* Белая стрелка */
+}
